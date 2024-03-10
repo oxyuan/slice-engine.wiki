@@ -1,6 +1,6 @@
 ## 流程图
 
-![流程图](./.img/img.png)
+![流程图](https://github.com/oxyuan/slice-engine/blob/main/.img/img.png)
 
 
 ## 流程说明
